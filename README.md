@@ -12,20 +12,6 @@ multimodal language model interprets the event and plans concrete visual
 targets, while SAM3 performs region detection. An optional offline package
 improves the natural-language grounding skill without updating model weights.
 
-## Highlights
-
-- **Modality-aware execution** — text-only, image-only, and multimodal samples
-  follow the shortest applicable path through the graph.
-- **Structured event extraction** — event types and role names are constrained
-  by the ontology in `vegas_agent/ontology.py`.
-- **Interactive visual grounding** — SAM3 detections are accepted, retried, or
-  refined independently for each image argument.
-- **Explicit coordinate handling** — output boxes can use raw-image,
-  compressed-image, or both coordinate systems.
-- **Evolving grounding skills** — prompt rules can be trained and validated
-  offline while the online models remain frozen.
-- **Reproducible evaluation** — the repository includes M2E2-style adapters,
-  resumable inference, modality-specific scorers, and a direct baseline.
 
 ## Repository layout
 
