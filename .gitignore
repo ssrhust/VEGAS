@@ -1,0 +1,30 @@
+# Environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Experiment outputs, logs, and checkpoints
+outputs/
+logs/
+*.log
+*.pid
+pid.txt
+
+# Model weights and OS files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.DS_Store
+Thumbs.db

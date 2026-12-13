@@ -1,0 +1,36 @@
+# VEGAS skill-evolution configuration template.
+# Fill every empty value before running a real training job.
+
+run:
+  output_dir: outputs/runs
+  max_episodes:
+
+data:
+  data_root:
+  images_subdir:
+  train_split:
+  val_split:
+  max_episodes:
+
+episode:
+  mode: role_hint
+  iou_threshold: 0.5
+
+skill:
+  path:
+
+sam3:
+  endpoint:
+  timeout: 120.0
+  threshold: 0.3
+  serialise_gpu: true
+
+mllm:
+  model:
+  base_url:
+  api_key:
+  max_tokens: 8192
+  timeout: 180.0
+  image_format: data_url
+  thinking:
+    type: disabled

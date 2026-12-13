@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vegas-skill-evolution"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "json-repair>=0.25",
+    "Pillow>=10.0",
+]
+
+[project.scripts]
+vegas-evolve-skills = "vegas_skill_evolution.scripts.run_evolve_skills:main"
+vegas-eval-skills = "vegas_skill_evolution.scripts.run_eval_skills:main"
+
+[tool.setuptools]
+package-dir = {"vegas_skill_evolution" = "src"}
+packages = [
+    "vegas_skill_evolution",
+    "vegas_skill_evolution.scripts",
+    "vegas_skill_evolution.utils",
+]
